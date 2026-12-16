@@ -13,7 +13,7 @@ config_version=5
 config/name="PixelPen"
 config/version="1.2.0"
 run/main_scene="res://addons/net.yarvis.pixel_pen/editor/editor_main_ui.tscn"
-config/features=PackedStringArray("4.7", "Mobile")
+config/features=PackedStringArray("4.8", "Mobile")
 boot_splash/show_image=false
 config/icon="res://addons/net.yarvis.pixel_pen/resources/icon/Icon.png"
 
@@ -22,6 +22,7 @@ config/icon="res://addons/net.yarvis.pixel_pen/resources/icon/Icon.png"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/mode=2
+window/size/enable_toggle_fullscreen_shortcut=false
 
 [editor_plugins]
 

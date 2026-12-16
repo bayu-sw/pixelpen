@@ -157,7 +157,7 @@ text = "height"
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 3.0
-focus_next = NodePath("/root/@EditorNode@19513/@Panel@14/@VBoxContainer@15/DockVSplitMain/DockHSplitMain/@VBoxContainer@37/DockVSplitCenter/@VSplitContainer@101/@VBoxContainer@102/@EditorMainScreen@160/MainScreen/@CanvasItemEditor@10138/@VSplitContainer@9897/@HSplitContainer@9899/@HSplitContainer@9901/@Control@9902/@SubViewportContainer@9903/@SubViewport@9904/NewProjectDialog/Control/Margin/VBoxContainer/Actions/ConfirmBtn")
+focus_next = NodePath("/root/@EditorNode@20509/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/NewProjectDialog/Control/Margin/VBoxContainer/Actions/ConfirmBtn")
 text = "32"
 alignment = 2
 select_all_on_focus = true
@@ -187,7 +187,7 @@ alignment = 2
 
 [node name="CancelBtn" type="Button" parent="Control/Margin/VBoxContainer/Actions" unique_id=1027096051]
 layout_mode = 2
-focus_next = NodePath("/root/@EditorNode@19513/@Panel@14/@VBoxContainer@15/DockVSplitMain/DockHSplitMain/@VBoxContainer@37/DockVSplitCenter/@VSplitContainer@101/@VBoxContainer@102/@EditorMainScreen@160/MainScreen/@CanvasItemEditor@10138/@VSplitContainer@9897/@HSplitContainer@9899/@HSplitContainer@9901/@Control@9902/@SubViewportContainer@9903/@SubViewport@9904/NewProjectDialog/Control/Margin/VBoxContainer/HBoxContainer/LineEditName")
+focus_next = NodePath("/root/@EditorNode@20509/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/NewProjectDialog/Control/Margin/VBoxContainer/HBoxContainer/LineEditName")
 text = "Cancel"
 
 [node name="ConfirmBtn" type="Button" parent="Control/Margin/VBoxContainer/Actions" unique_id=1027096052]

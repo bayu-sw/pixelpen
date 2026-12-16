@@ -7,12 +7,13 @@ PixelPen is a free and open-source pixel art editor, created with the Godot Engi
 ## How to Use
 
 ### Plugins:
+- Use Godot **4.8** or newer.
 - Download the release version of this project from the [Releases page](https://github.com/pixelpen-dev/pixelpen/releases).
 - Alternatively, download it directly from [AssetStore](https://store.godotengine.org/asset/yarvis/pixelpen/).
 - Ensure the plugin directory is `addons/net.yarvis.pixel_pen`.
 
 > [!TIP]
-> - Disable single window mode in editor. When PixelPen launch, it will be in separate window.
+> - Click the **PixelPen** editor tab to open its window. Disable single-window mode in the editor for a separate native window. Clicking the tab again focuses the same PixelPen window; the previous editor tab stays selected.
 > - Use pen tablet driver to `wintab` for windows in project settings.
 > - You can also use our recent commit build here [Artifact](https://github.com/pixelpen-dev/pixelpen/actions). Please be careful, make sure to backup your project first before using it.
 

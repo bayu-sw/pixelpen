@@ -95,7 +95,7 @@ text = "Height"
 [node name="LineEditH" type="LineEdit" parent="Control/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer2" unique_id=674263458]
 layout_mode = 2
 size_flags_horizontal = 3
-focus_next = NodePath("/root/@EditorNode@19513/@Panel@14/@VBoxContainer@15/DockVSplitMain/DockHSplitMain/@VBoxContainer@37/DockVSplitCenter/@VSplitContainer@101/@VBoxContainer@102/@EditorMainScreen@160/MainScreen/@CanvasItemEditor@10138/@VSplitContainer@9897/@HSplitContainer@9899/@HSplitContainer@9901/@Control@9902/@SubViewportContainer@9903/@SubViewport@9904/EditCanvasSize/Control/Actions/ResetBtn")
+focus_next = NodePath("/root/@EditorNode@20509/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/EditCanvasSize/Control/Actions/ResetBtn")
 placeholder_text = "1"
 alignment = 2
 select_all_on_focus = true
@@ -147,7 +147,7 @@ size_flags_horizontal = 3
 
 [node name="CancelBtn" type="Button" parent="Control/Actions" unique_id=930368953]
 layout_mode = 2
-focus_next = NodePath("/root/@EditorNode@19513/@Panel@14/@VBoxContainer@15/DockVSplitMain/DockHSplitMain/@VBoxContainer@37/DockVSplitCenter/@VSplitContainer@101/@VBoxContainer@102/@EditorMainScreen@160/MainScreen/@CanvasItemEditor@10138/@VSplitContainer@9897/@HSplitContainer@9899/@HSplitContainer@9901/@Control@9902/@SubViewportContainer@9903/@SubViewport@9904/EditCanvasSize/Control/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/LineEditW")
+focus_next = NodePath("/root/@EditorNode@20509/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/EditCanvasSize/Control/MarginContainer/HBoxContainer/VBoxContainer/HBoxContainer/LineEditW")
 text = "Cancel"
 
 [node name="ApplyBtn" type="Button" parent="Control/Actions" unique_id=930368954]

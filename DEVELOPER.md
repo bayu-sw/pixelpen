@@ -15,14 +15,14 @@ extension, and work within the codebase. For end-user instructions see
 
 | Component            | Version / Tool                                    |
 | -------------------- | ------------------------------------------------- |
-| Engine               | Godot **4.7.x** (project targets `4.7`)           |
+| Engine               | Godot **4.8.x** (project targets `4.8`)           |
 | Native bindings      | [`godot-cpp`](https://github.com/godotengine/godot-cpp) — pinned at `godot-4.5-stable` (submodule) |
 | Extension minimum    | Godot `4.5` (`compatibility_minimum` in the `.gdextension`) |
 | Build system         | [SCons](https://scons.org/) 4.x + Python 3.x      |
 | Language             | GDScript (UI/logic) and C++17 (GDExtension)       |
 
 > The extension is compiled against the godot-cpp `4.5` API and relies on
-> GDExtension forward-compatibility to run inside Godot 4.7. An extension built
+> GDExtension forward-compatibility to run inside Godot 4.8. An extension built
 > against an older API works in newer minor versions, but not the reverse.
 
 ---
@@ -62,7 +62,7 @@ pixelpen/
 
 ## Prerequisites
 
-- **Godot 4.7.x** editor (standard build).
+- **Godot 4.8.x** editor (standard build).
 - **Python 3.x** and **SCons 4.x** — `pip install scons`.
 - A C++ toolchain for your target platform:
   - **Windows** — MSVC (Visual Studio Build Tools). The build uses MSVC by default.
@@ -137,7 +137,23 @@ PixelPen can be run two ways from the same project:
   `run/main_scene`). Export it like any Godot project to ship a desktop or mobile app.
 - **Editor plugin** — enable the plugin under
   *Project → Project Settings → Plugins*. PixelPen opens in its own window from the
-  editor toolbar. Disable single-window mode so it detaches cleanly.
+  **PixelPen** editor tab. Disable single-window mode so it detaches cleanly.
+
+### Godot 4.8 window behavior
+
+Godot 4.8 turns main screens into docks. PixelPen registers a main-screen-only
+`EditorDock` as its launcher, then restores the previous editor tab and opens or
+focuses its own `Window`. The launcher cannot float, move into a side/bottom dock,
+or be closed from the dock menu. The PixelPen UI remains in `editor_window.tscn`,
+including its existing maximized startup and embedded child dialogs. Closing the
+window resets its state; disabling the plugin also removes the window and launcher.
+
+The standalone project disables 4.8's new built-in fullscreen shortcut to retain
+its existing keyboard behavior. The addon does not change a host project's input
+settings or the editor's single-window preference.
+
+See the [4.8 release notes](https://godotengine.org/releases/4.8/) and
+[migration guide](https://docs.godotengine.org/en/4.8/tutorials/migrating/upgrading_to_godot_4.8.html).
 
 ---
 
@@ -238,8 +254,8 @@ A fast, repeatable approach for a specific flow is a headless SceneTree script:
 
 ```sh
 # Windows example — adjust the Godot path for your platform
-"…/Godot_v4.7.1-stable_win64_console.exe" --headless --path project --import
-"…/Godot_v4.7.1-stable_win64.exe" --path project -s res://your_probe.gd
+"…/Godot_v4.8-stable_win64_console.exe" --headless --path project --import
+"…/Godot_v4.8-stable_win64.exe" --path project -s res://your_probe.gd
 ```
 
 Such a probe can instantiate a scene, drive it for a few frames, and either assert
@@ -247,6 +263,20 @@ state or capture `get_viewport().get_texture().get_image()` to a PNG for visual
 inspection. Always run a headless `--import` after touching scenes, scripts, or
 imported assets to confirm there are no parse or import errors, and remove any
 temporary probe scripts before committing.
+
+For launcher changes, verify in Godot 4.8 with both editor single-window modes:
+
+- Startup leaves PixelPen closed. Select 2D, 3D, or Script, then click PixelPen:
+  its window opens and the previous tab stays selected.
+- Click PixelPen again: the same window and document state remain, with focus
+  returned to PixelPen. Close it, then click again to open a fresh window.
+- Disable the plugin while its window is open, then re-enable it: the old window
+  and launcher are removed, and exactly one working launcher returns.
+- Confirm that the PixelPen tab cannot float or move to a side/bottom dock,
+  and that dialogs still open inside the PixelPen window.
+
+Headless checks can validate the lifecycle, but native window focus and appearance
+also need a rendered editor run.
 
 ---
 
